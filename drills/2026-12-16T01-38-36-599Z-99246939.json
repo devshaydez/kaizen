@@ -1,0 +1,1253 @@
+{
+  "kaizenDemoBundle": 1,
+  "id": "2026-12-16T01-38-36-599Z-99246939",
+  "publishedAt": "2026-12-16T01:38:36.599Z",
+  "certificate": {
+    "version": 1,
+    "fingerprint": "0x9924693983d9420e124ea31d0ea47231f6718ecba9ec6e16f0d61c6bb2cfcc00",
+    "runId": "run-mxpgo574-b47a4ebe",
+    "runHash": "0x5d1a5ec4cfeb08473a915d4a24683f1d9d1146451f6400b5543d5ad069bd417d",
+    "validatorId": "res-it-bob",
+    "networkId": "net_c627d291",
+    "chain": {
+      "version": 1,
+      "networkId": "net_c627d291",
+      "validatorId": "res-it-bob",
+      "observerNodeId": "net_c627d291-a",
+      "genesisHash": "0x4a5946e4511032ae7262379f88711368af31b0cc79c8fbec6cab41bfd4f48a5c",
+      "faultStartedAt": "2026-12-16T01:38:02.056Z",
+      "faultEndedAt": "2026-12-16T01:38:20.115Z",
+      "recoveredAt": "2026-12-16T01:38:22.127Z",
+      "observations": [
+        {
+          "phase": "before-fault",
+          "at": "2026-12-16T01:38:01.950Z",
+          "best": {
+            "number": 4,
+            "hash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c"
+          },
+          "finalized": {
+            "number": 2,
+            "hash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb"
+          }
+        },
+        {
+          "phase": "during-fault",
+          "at": "2026-12-16T01:38:02.097Z",
+          "best": {
+            "number": 4,
+            "hash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c"
+          },
+          "finalized": {
+            "number": 2,
+            "hash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb"
+          }
+        },
+        {
+          "phase": "during-fault",
+          "at": "2026-12-16T01:38:20.077Z",
+          "best": {
+            "number": 6,
+            "hash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9"
+          },
+          "finalized": {
+            "number": 2,
+            "hash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb"
+          }
+        },
+        {
+          "phase": "after-recovery",
+          "at": "2026-12-16T01:38:20.120Z",
+          "best": {
+            "number": 6,
+            "hash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9"
+          },
+          "finalized": {
+            "number": 2,
+            "hash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb"
+          }
+        },
+        {
+          "phase": "after-recovery",
+          "at": "2026-12-16T01:38:22.127Z",
+          "best": {
+            "number": 6,
+            "hash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9"
+          },
+          "finalized": {
+            "number": 4,
+            "hash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c"
+          }
+        }
+      ],
+      "gaps": [],
+      "metrics": {
+        "recovered": true,
+        "timeToRecoverMs": 2012,
+        "finalityGapBlocks": 4,
+        "blocksMissed": 1,
+        "expectedBlockTimeMs": 6000
+      },
+      "consensus": {
+        "consensusVersion": 2,
+        "babeAuthorshipVersion": 2,
+        "finalityVersion": 2,
+        "authorings": [
+          {
+            "blockNumber": 4,
+            "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+            "slot": 299564180,
+            "kind": "secondary-plain",
+            "authorityIndex": 0,
+            "authoritySetId": "babe:0:fd284d37a9d1315f",
+            "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+            "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "epoch": 0,
+            "sessionId": 0,
+            "outcome": "authored",
+            "verification": "digest+secondary-rule",
+            "reasons": [
+              "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+            ]
+          },
+          {
+            "blockNumber": 4,
+            "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+            "slot": 299564180,
+            "kind": "secondary-plain",
+            "authorityIndex": 0,
+            "authoritySetId": "babe:0:fd284d37a9d1315f",
+            "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+            "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "epoch": 0,
+            "sessionId": 0,
+            "outcome": "authored",
+            "verification": "digest+secondary-rule",
+            "reasons": [
+              "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+            ]
+          },
+          {
+            "blockNumber": 6,
+            "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+            "slot": 299564182,
+            "kind": "secondary-plain",
+            "authorityIndex": 0,
+            "authoritySetId": "babe:0:fd284d37a9d1315f",
+            "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+            "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "epoch": 0,
+            "sessionId": 0,
+            "outcome": "authored",
+            "verification": "digest+secondary-rule",
+            "reasons": [
+              "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+            ]
+          },
+          {
+            "blockNumber": 6,
+            "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+            "slot": 299564182,
+            "kind": "secondary-plain",
+            "authorityIndex": 0,
+            "authoritySetId": "babe:0:fd284d37a9d1315f",
+            "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+            "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "epoch": 0,
+            "sessionId": 0,
+            "outcome": "authored",
+            "verification": "digest+secondary-rule",
+            "reasons": [
+              "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+            ]
+          },
+          {
+            "blockNumber": 6,
+            "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+            "slot": 299564182,
+            "kind": "secondary-plain",
+            "authorityIndex": 0,
+            "authoritySetId": "babe:0:fd284d37a9d1315f",
+            "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+            "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "epoch": 0,
+            "sessionId": 0,
+            "outcome": "authored",
+            "verification": "digest+secondary-rule",
+            "reasons": [
+              "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+            ]
+          }
+        ],
+        "authoritySets": [
+          {
+            "authoritySetId": "babe:0:fd284d37a9d1315f",
+            "epoch": 0,
+            "startSlot": 0,
+            "durationSlots": 1200,
+            "genesisSlot": 299564177,
+            "randomness": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "authorities": [
+              {
+                "index": 0,
+                "key": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+                "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+                "weight": "1"
+              },
+              {
+                "index": 1,
+                "key": "0x8eaf04151687736326c9fea17e25fc5287613693c912909cb226aa4794f26a48",
+                "validatorId": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+                "weight": "1"
+              }
+            ]
+          }
+        ],
+        "finality": [
+          {
+            "blockNumber": 4,
+            "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+            "finalized": true,
+            "finalizedNumber": 2,
+            "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+            "setId": 0,
+            "epoch": 0,
+            "authorityCount": null,
+            "lagBlocks": 2,
+            "classification": "normal",
+            "reasons": [],
+            "at": "2026-12-16T01:38:02.094Z"
+          },
+          {
+            "blockNumber": 4,
+            "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+            "finalized": true,
+            "finalizedNumber": 2,
+            "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+            "setId": 0,
+            "epoch": 0,
+            "authorityCount": null,
+            "lagBlocks": 2,
+            "classification": "normal",
+            "reasons": [],
+            "at": "2026-12-16T01:38:02.100Z"
+          },
+          {
+            "blockNumber": 6,
+            "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+            "finalized": true,
+            "finalizedNumber": 2,
+            "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+            "setId": 0,
+            "epoch": 0,
+            "authorityCount": null,
+            "lagBlocks": 4,
+            "classification": "normal",
+            "reasons": [],
+            "at": "2026-12-16T01:38:20.114Z"
+          },
+          {
+            "blockNumber": 6,
+            "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+            "finalized": true,
+            "finalizedNumber": 2,
+            "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+            "setId": 0,
+            "epoch": 0,
+            "authorityCount": null,
+            "lagBlocks": 4,
+            "classification": "normal",
+            "reasons": [],
+            "at": "2026-12-16T01:38:20.124Z"
+          },
+          {
+            "blockNumber": 6,
+            "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+            "finalized": true,
+            "finalizedNumber": 4,
+            "finalizedHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+            "setId": 0,
+            "epoch": 0,
+            "authorityCount": null,
+            "lagBlocks": 2,
+            "classification": "normal",
+            "reasons": [],
+            "at": "2026-12-16T01:38:22.130Z"
+          }
+        ],
+        "grandpaTransitions": [],
+        "babeEpochTransitions": [],
+        "context": {
+          "eraId": 0,
+          "sessionId": 0,
+          "babeEpoch": 0,
+          "babeAuthoritySetId": "babe:0:fd284d37a9d1315f",
+          "grandpaSetId": 0,
+          "validatorCount": 2,
+          "eraPoints": {
+            "total": 83,
+            "byValidator": [
+              {
+                "validatorId": "5C4hrfjw9DjXZTzV3MwzrrAr9P1MJhSrvWGWqi1eSuyUpnhM",
+                "points": 1
+              },
+              {
+                "validatorId": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+                "points": 42
+              },
+              {
+                "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+                "points": 40
+              }
+            ]
+          },
+          "transitionsObserved": [
+            "unavailable reads: grandpa.authorities"
+          ]
+        },
+        "incomplete": false,
+        "incompleteReasons": []
+      }
+    },
+    "signature": {
+      "address": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+      "publicKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+      "scheme": "sr25519",
+      "source": "dev",
+      "dev": true,
+      "signature": "0xea00af72f05a7da6d195d886734841c2ebfa5effc47a3e2cd6c999369b2b0a138b1df58569c98a538584b624b1e5d0d0c22477d7a2d45a2e0139c9f556d26d8a"
+    },
+    "signedAt": "2026-12-16T01:38:22.271Z",
+    "evidenceHash": "0x4486cd96c737af896970d7ef09d3b82bc9635641af8d5847af354e68c364933e",
+    "outcome": "passed"
+  },
+  "run": {
+    "id": "run-mxpgo574-b47a4ebe",
+    "scenarioId": "scn-mxpgo56v-0a2f909b",
+    "scenarioName": "resilience pause drill",
+    "scenarioSchemaVersion": 1,
+    "snapshot": {
+      "id": "scn-mxpgo56v-0a2f909b",
+      "name": "resilience pause drill",
+      "description": "live proof-of-resilience test",
+      "schemaVersion": 1,
+      "tags": [],
+      "requires": {
+        "designatedTest": true,
+        "preset": "two-node"
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "order": 0,
+          "operation": {
+            "type": "pause",
+            "config": {
+              "node": "bob",
+              "durationMs": 15000
+            }
+          },
+          "delayBeforeMs": 0,
+          "delayAfterMs": 0,
+          "timeoutMs": 90000,
+          "preconditions": [
+            {
+              "kind": "rpc-reachable",
+              "expect": true,
+              "node": "bob"
+            },
+            {
+              "kind": "process-state",
+              "expect": [
+                "running"
+              ],
+              "node": "bob"
+            }
+          ],
+          "postconditions": [
+            {
+              "kind": "recovery-verified",
+              "node": "bob"
+            },
+            {
+              "kind": "rpc-reachable",
+              "expect": true,
+              "node": "bob"
+            }
+          ]
+        }
+      ],
+      "execution": {
+        "onPreconditionFailed": "abort-run",
+        "onStepFailed": "abort-run",
+        "onVerificationInconclusive": "fail-step",
+        "onStepTimeout": "fail-step",
+        "onCleanupFailed": "cancel-run",
+        "cancellation": "cleanup-then-stop"
+      },
+      "validation": {
+        "valid": true,
+        "schemaVersion": 1,
+        "issues": [],
+        "errorCount": 0,
+        "warningCount": 0,
+        "worstCaseDurationMs": 90000,
+        "stepCount": 1
+      },
+      "validationStatus": "valid",
+      "createdBy": "it",
+      "updatedBy": "it",
+      "createdAt": "2026-12-16T01:38:01.927Z",
+      "updatedAt": "2026-12-16T01:38:01.927Z"
+    },
+    "networkId": "net_c627d291",
+    "networkName": "res-it",
+    "state": "completed",
+    "currentStepId": "s1",
+    "targetNodes": [
+      {
+        "label": "bob",
+        "nodeId": "net_c627d291-b",
+        "nodeName": "res-it-bob"
+      }
+    ],
+    "requestedBy": "it",
+    "replayOfRunId": null,
+    "executorPid": 2399,
+    "steps": [
+      {
+        "stepId": "s1",
+        "order": 0,
+        "operationType": "pause",
+        "faultType": "pause",
+        "nodeLabel": "bob",
+        "nodeId": "net_c627d291-b",
+        "nodeName": "res-it-bob",
+        "state": "completed",
+        "startedAt": "2026-12-16T01:38:01.941Z",
+        "finishedAt": "2026-12-16T01:38:20.080Z",
+        "preconditions": [
+          {
+            "kind": "rpc-reachable",
+            "node": "bob",
+            "nodeId": "net_c627d291-b",
+            "verdict": "satisfied",
+            "detail": "rpc-reachable=true (expect true): rpc reachable (peers=1), head=#4",
+            "attempts": 1,
+            "waitedMs": 5,
+            "at": "2026-12-16T01:38:01.947Z"
+          },
+          {
+            "kind": "process-state",
+            "node": "bob",
+            "nodeId": "net_c627d291-b",
+            "verdict": "satisfied",
+            "detail": "process status=running pid=2487 alive=true; expect [running]",
+            "attempts": 1,
+            "waitedMs": 0,
+            "at": "2026-12-16T01:38:01.947Z"
+          }
+        ],
+        "postconditions": [
+          {
+            "kind": "recovery-verified",
+            "node": "bob",
+            "nodeId": "net_c627d291-b",
+            "verdict": "satisfied",
+            "detail": "latest fault flt-mxpgo57q-c124e9fe (pause, state=completed) recoveryVerified=true",
+            "attempts": 1,
+            "waitedMs": 1,
+            "at": "2026-12-16T01:38:20.076Z"
+          },
+          {
+            "kind": "rpc-reachable",
+            "node": "bob",
+            "nodeId": "net_c627d291-b",
+            "verdict": "satisfied",
+            "detail": "rpc-reachable=true (expect true): rpc reachable (peers=1), head=#6",
+            "attempts": 1,
+            "waitedMs": 3,
+            "at": "2026-12-16T01:38:20.079Z"
+          }
+        ],
+        "verification": "satisfied",
+        "faultId": "flt-mxpgo57q-c124e9fe",
+        "outcome": "verified",
+        "claims": {
+          "applied": true,
+          "effectObserved": true,
+          "faultRemoved": true,
+          "recovered": true,
+          "recoveryVerified": true
+        },
+        "durationMs": 18105,
+        "policyApplied": null,
+        "warnings": [],
+        "error": null
+      }
+    ],
+    "validation": {
+      "valid": true,
+      "schemaVersion": 1,
+      "issues": [],
+      "errorCount": 0,
+      "warningCount": 0,
+      "worstCaseDurationMs": 90000,
+      "stepCount": 1
+    },
+    "warnings": [],
+    "error": null,
+    "cleanup": {
+      "checkedAt": "2026-12-16T01:38:20.081Z",
+      "activeFaultsFound": 0,
+      "actions": [],
+      "quarantined": false,
+      "verified": true,
+      "detail": "active faults at finish: 0; nothing to roll back; no quarantine"
+    },
+    "cancellation": null,
+    "createdAt": "2026-12-16T01:38:01.936Z",
+    "startedAt": "2026-12-16T01:38:01.940Z",
+    "updatedAt": "2026-12-16T01:38:20.081Z",
+    "finishedAt": "2026-12-16T01:38:20.081Z",
+    "currentStepOrder": 0
+  },
+  "verificationOnline": {
+    "status": "verified",
+    "reasons": [
+      "drill outcome: passed (finality advanced past the pre-fault maximum and all metrics are derivable)",
+      "chain: 11 block hash(es) match the network",
+      "DEV KEY: signed with a public test key — proves integrity, not operator identity"
+    ],
+    "integrity": {
+      "fingerprintMatches": true,
+      "recomputedFingerprint": "0x9924693983d9420e124ea31d0ea47231f6718ecba9ec6e16f0d61c6bb2cfcc00",
+      "signatureValid": true,
+      "addressMatchesKey": true,
+      "metadataMatches": true,
+      "dev": true
+    },
+    "chain": {
+      "status": "verified",
+      "reason": "11 block hash(es) match the network",
+      "checks": [
+        {
+          "phase": "genesis",
+          "kind": "genesis",
+          "number": 0,
+          "expected": "0x4a5946e4511032ae7262379f88711368af31b0cc79c8fbec6cab41bfd4f48a5c",
+          "actual": "0x4a5946e4511032ae7262379f88711368af31b0cc79c8fbec6cab41bfd4f48a5c",
+          "ok": true
+        },
+        {
+          "phase": "before-fault",
+          "kind": "best",
+          "number": 4,
+          "expected": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "actual": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "ok": true
+        },
+        {
+          "phase": "before-fault",
+          "kind": "finalized",
+          "number": 2,
+          "expected": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "actual": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "ok": true
+        },
+        {
+          "phase": "during-fault",
+          "kind": "best",
+          "number": 4,
+          "expected": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "actual": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "ok": true
+        },
+        {
+          "phase": "during-fault",
+          "kind": "finalized",
+          "number": 2,
+          "expected": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "actual": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "ok": true
+        },
+        {
+          "phase": "during-fault",
+          "kind": "best",
+          "number": 6,
+          "expected": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "actual": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "ok": true
+        },
+        {
+          "phase": "during-fault",
+          "kind": "finalized",
+          "number": 2,
+          "expected": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "actual": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "ok": true
+        },
+        {
+          "phase": "after-recovery",
+          "kind": "best",
+          "number": 6,
+          "expected": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "actual": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "ok": true
+        },
+        {
+          "phase": "after-recovery",
+          "kind": "finalized",
+          "number": 2,
+          "expected": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "actual": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "ok": true
+        },
+        {
+          "phase": "after-recovery",
+          "kind": "best",
+          "number": 6,
+          "expected": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "actual": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "ok": true
+        },
+        {
+          "phase": "after-recovery",
+          "kind": "finalized",
+          "number": 4,
+          "expected": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "actual": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "ok": true
+        }
+      ]
+    },
+    "devKey": true,
+    "consensus": {
+      "consensusVersion": 2,
+      "babeAuthorshipVersion": 2,
+      "finalityVersion": 2,
+      "authorings": [
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "slot": 299564180,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "slot": 299564180,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "slot": 299564182,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "slot": 299564182,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "slot": 299564182,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        }
+      ],
+      "authoritySets": [
+        {
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "epoch": 0,
+          "startSlot": 0,
+          "durationSlots": 1200,
+          "genesisSlot": 299564177,
+          "randomness": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "authorities": [
+            {
+              "index": 0,
+              "key": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+              "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+              "weight": "1"
+            },
+            {
+              "index": 1,
+              "key": "0x8eaf04151687736326c9fea17e25fc5287613693c912909cb226aa4794f26a48",
+              "validatorId": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+              "weight": "1"
+            }
+          ]
+        }
+      ],
+      "finality": [
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 2,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:02.094Z"
+        },
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 2,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:02.100Z"
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 4,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:20.114Z"
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 4,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:20.124Z"
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "finalized": true,
+          "finalizedNumber": 4,
+          "finalizedHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 2,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:22.130Z"
+        }
+      ],
+      "grandpaTransitions": [],
+      "babeEpochTransitions": [],
+      "context": {
+        "eraId": 0,
+        "sessionId": 0,
+        "babeEpoch": 0,
+        "babeAuthoritySetId": "babe:0:fd284d37a9d1315f",
+        "grandpaSetId": 0,
+        "validatorCount": 2,
+        "eraPoints": {
+          "total": 83,
+          "byValidator": [
+            {
+              "validatorId": "5C4hrfjw9DjXZTzV3MwzrrAr9P1MJhSrvWGWqi1eSuyUpnhM",
+              "points": 1
+            },
+            {
+              "validatorId": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+              "points": 42
+            },
+            {
+              "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+              "points": 40
+            }
+          ]
+        },
+        "transitionsObserved": [
+          "unavailable reads: grandpa.authorities"
+        ]
+      },
+      "incomplete": false,
+      "incompleteReasons": []
+    },
+    "evidence": {
+      "outcome": "passed",
+      "reasons": [
+        "finality advanced past the pre-fault maximum and all metrics are derivable"
+      ],
+      "integrity": {
+        "complete": true,
+        "metricsMatch": true,
+        "timestampsConsistent": true,
+        "observationsValid": true,
+        "consensus": {
+          "present": true,
+          "complete": true,
+          "reasons": []
+        },
+        "checks": [
+          {
+            "name": "observations",
+            "ok": true,
+            "detail": "5 observation(s) have valid block references and finalized ≤ best"
+          },
+          {
+            "name": "timestamps",
+            "ok": true,
+            "detail": "observations are phase-ordered and consistent with the fault window"
+          },
+          {
+            "name": "phase-coverage",
+            "ok": true,
+            "detail": "before-fault, during-fault and after-recovery observations are all present"
+          },
+          {
+            "name": "metrics-recomputation",
+            "ok": true,
+            "detail": "stored metrics equal a fresh recomputation from the observations"
+          },
+          {
+            "name": "metric-derivability",
+            "ok": true,
+            "detail": "time-to-recover, finality gap and blocks missed are all derivable"
+          },
+          {
+            "name": "consensus-context",
+            "ok": true,
+            "detail": "BABE authorship / GRANDPA finality / session-epoch context is complete"
+          }
+        ],
+        "reasons": [],
+        "recomputedMetrics": {
+          "recovered": true,
+          "timeToRecoverMs": 2012,
+          "finalityGapBlocks": 4,
+          "blocksMissed": 1,
+          "expectedBlockTimeMs": 6000,
+          "recoveredAt": "2026-12-16T01:38:22.127Z"
+        },
+        "evidenceHash": "0x4486cd96c737af896970d7ef09d3b82bc9635641af8d5847af354e68c364933e"
+      }
+    },
+    "evidenceHashMatches": true
+  },
+  "verificationOffline": {
+    "status": "unverifiable",
+    "reasons": [
+      "drill outcome: passed (finality advanced past the pre-fault maximum and all metrics are derivable)",
+      "chain: network offline: no RPC endpoint for this network",
+      "DEV KEY: signed with a public test key — proves integrity, not operator identity"
+    ],
+    "integrity": {
+      "fingerprintMatches": true,
+      "recomputedFingerprint": "0x9924693983d9420e124ea31d0ea47231f6718ecba9ec6e16f0d61c6bb2cfcc00",
+      "signatureValid": true,
+      "addressMatchesKey": true,
+      "metadataMatches": true,
+      "dev": true
+    },
+    "chain": {
+      "status": "unverifiable",
+      "reason": "network offline: no RPC endpoint for this network",
+      "checks": []
+    },
+    "devKey": true,
+    "consensus": {
+      "consensusVersion": 2,
+      "babeAuthorshipVersion": 2,
+      "finalityVersion": 2,
+      "authorings": [
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "slot": 299564180,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "slot": 299564180,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "slot": 299564182,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "slot": 299564182,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "slot": 299564182,
+          "kind": "secondary-plain",
+          "authorityIndex": 0,
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "authorityKey": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+          "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+          "epoch": 0,
+          "sessionId": 0,
+          "outcome": "authored",
+          "verification": "digest+secondary-rule",
+          "reasons": [
+            "epoch start slot 0 precedes genesis slot 299564177: the recorded epoch bounds are not usable, so slot membership was not checked"
+          ]
+        }
+      ],
+      "authoritySets": [
+        {
+          "authoritySetId": "babe:0:fd284d37a9d1315f",
+          "epoch": 0,
+          "startSlot": 0,
+          "durationSlots": 1200,
+          "genesisSlot": 299564177,
+          "randomness": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "authorities": [
+            {
+              "index": 0,
+              "key": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+              "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+              "weight": "1"
+            },
+            {
+              "index": 1,
+              "key": "0x8eaf04151687736326c9fea17e25fc5287613693c912909cb226aa4794f26a48",
+              "validatorId": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+              "weight": "1"
+            }
+          ]
+        }
+      ],
+      "finality": [
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 2,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:02.094Z"
+        },
+        {
+          "blockNumber": 4,
+          "blockHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 2,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:02.100Z"
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 4,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:20.114Z"
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "finalized": true,
+          "finalizedNumber": 2,
+          "finalizedHash": "0x1a3aeb80dc32f379bd09f3f879476b6d96a2b5ce637c214d40ca99f03fc74ceb",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 4,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:20.124Z"
+        },
+        {
+          "blockNumber": 6,
+          "blockHash": "0x64b32dc51f8c98cbcc4b8f0c7af2928bed2624ba891d9a5508116f265bae13b9",
+          "finalized": true,
+          "finalizedNumber": 4,
+          "finalizedHash": "0x0f82dcc17e4cc0bbe8af222536b270c96a0c8e1cb6d988ce8558d986c04dc36c",
+          "setId": 0,
+          "epoch": 0,
+          "authorityCount": null,
+          "lagBlocks": 2,
+          "classification": "normal",
+          "reasons": [],
+          "at": "2026-12-16T01:38:22.130Z"
+        }
+      ],
+      "grandpaTransitions": [],
+      "babeEpochTransitions": [],
+      "context": {
+        "eraId": 0,
+        "sessionId": 0,
+        "babeEpoch": 0,
+        "babeAuthoritySetId": "babe:0:fd284d37a9d1315f",
+        "grandpaSetId": 0,
+        "validatorCount": 2,
+        "eraPoints": {
+          "total": 83,
+          "byValidator": [
+            {
+              "validatorId": "5C4hrfjw9DjXZTzV3MwzrrAr9P1MJhSrvWGWqi1eSuyUpnhM",
+              "points": 1
+            },
+            {
+              "validatorId": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+              "points": 42
+            },
+            {
+              "validatorId": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+              "points": 40
+            }
+          ]
+        },
+        "transitionsObserved": [
+          "unavailable reads: grandpa.authorities"
+        ]
+      },
+      "incomplete": false,
+      "incompleteReasons": []
+    },
+    "evidence": {
+      "outcome": "passed",
+      "reasons": [
+        "finality advanced past the pre-fault maximum and all metrics are derivable"
+      ],
+      "integrity": {
+        "complete": true,
+        "metricsMatch": true,
+        "timestampsConsistent": true,
+        "observationsValid": true,
+        "consensus": {
+          "present": true,
+          "complete": true,
+          "reasons": []
+        },
+        "checks": [
+          {
+            "name": "observations",
+            "ok": true,
+            "detail": "5 observation(s) have valid block references and finalized ≤ best"
+          },
+          {
+            "name": "timestamps",
+            "ok": true,
+            "detail": "observations are phase-ordered and consistent with the fault window"
+          },
+          {
+            "name": "phase-coverage",
+            "ok": true,
+            "detail": "before-fault, during-fault and after-recovery observations are all present"
+          },
+          {
+            "name": "metrics-recomputation",
+            "ok": true,
+            "detail": "stored metrics equal a fresh recomputation from the observations"
+          },
+          {
+            "name": "metric-derivability",
+            "ok": true,
+            "detail": "time-to-recover, finality gap and blocks missed are all derivable"
+          },
+          {
+            "name": "consensus-context",
+            "ok": true,
+            "detail": "BABE authorship / GRANDPA finality / session-epoch context is complete"
+          }
+        ],
+        "reasons": [],
+        "recomputedMetrics": {
+          "recovered": true,
+          "timeToRecoverMs": 2012,
+          "finalityGapBlocks": 4,
+          "blocksMissed": 1,
+          "expectedBlockTimeMs": 6000,
+          "recoveredAt": "2026-12-16T01:38:22.127Z"
+        },
+        "evidenceHash": "0x4486cd96c737af896970d7ef09d3b82bc9635641af8d5847af354e68c364933e"
+      }
+    },
+    "evidenceHashMatches": true
+  },
+  "score": {
+    "version": 2,
+    "validatorId": "res-it-bob",
+    "score": 35,
+    "quality": 0.8798812295232343,
+    "confidence": 0.3934693393952823,
+    "coverage": 1,
+    "effectiveRuns": 0.9999999970584031,
+    "runs": 1,
+    "faultsSurvived": 1,
+    "latestCertifiedAt": "2026-12-16T01:38:22.271Z",
+    "asOf": "2026-12-16T01:38:22.282Z",
+    "perRun": [
+      {
+        "runId": "run-mxpgo574-b47a4ebe",
+        "survived": true,
+        "quality": 0.8798812295232343,
+        "weight": 0.9999999970584031,
+        "ageDays": 1.2731481481481482e-7,
+        "coverage": 1,
+        "eligible": true
+      }
+    ],
+    "excluded": [],
+    "excludedReasons": {}
+  },
+  "anchor": {
+    "status": "in-block",
+    "blockHash": "0x0edacb1b1d6bea0177b8f221d407bfc9825d190b8364d2ce93c3f5ae1fab8f69",
+    "extrinsicIndex": 1,
+    "txHash": "0xd65c2b6d3170145fd09220c7cd72b987fdb274abe30b902688c8bc5f2b8dec3a",
+    "remark": "kaizen:certificate:v1:0x9924693983d9420e124ea31d0ea47231f6718ecba9ec6e16f0d61c6bb2cfcc00",
+    "signer": "5HBnAqniYhyupDT1ccsTSRkdy3EbCAaZC6ii9XFon8WQwEaR",
+    "blockNumber": 915110,
+    "network": {
+      "ws": "wss://test-node-v3.portaldot.dev",
+      "genesisHash": "0xd4f9acbcf7f52388d8b095abe3c198d19fc510e0343e643e87cfbccb155283bd"
+    }
+  },
+  "workflow": {
+    "runId": "49694225185",
+    "url": "https://github.com/devshaydez/kaizen/actions/runs/49694225185",
+    "event": "schedule",
+    "sha": "8f2dffa582a8955b1af65f4eda7aa959322445be"
+  }
+}
