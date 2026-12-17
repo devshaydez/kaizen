@@ -1,6 +1,24 @@
 {
   "drills": [
     {
+      "id": "2026-12-17T15-26-43-377Z-a85249bc",
+      "publishedAt": "2026-12-17T15:26:43.377Z",
+      "fingerprint": "0xa85249bc84ee07e84956b44adff547313a8eb4074aa83c54b08820136fbd7c2c",
+      "validatorId": "res-it-bob",
+      "recovered": true,
+      "timeToRecoverMs": 2019,
+      "finalityGapBlocks": 4,
+      "score": 35,
+      "anchor": {
+        "status": "in-block",
+        "txHash": "0x5e979cadd75480a20f8caabc20afe961fe1aa7c70e409f086c90498fc87cab08",
+        "blockNumber": 937681,
+        "finality": "in-block",
+        "signerAddress": "5HBnAqniYhyupDT1ccsTSRkdy3EbCAaZC6ii9XFon8WQwEaR"
+      },
+      "workflowUrl": "https://github.com/devshaydez/kaizen/actions/runs/50087859265"
+    },
+    {
       "id": "2026-12-17T08-32-18-597Z-91f8b166",
       "publishedAt": "2026-12-17T08:32:18.597Z",
       "fingerprint": "0x91f8b1664fd1f49ad6cb08fbc4254acc6f85911a7dd781fb454f34cccb1deb6c",
@@ -2791,5 +2809,5 @@
       "workflowUrl": "https://github.com/Shaydez-Defi/kaizen/actions/runs/40105314125"
     }
   ],
-  "updatedAt": "2026-12-17T08:32:18.597Z"
+  "updatedAt": "2026-12-17T15:26:43.377Z"
 }
